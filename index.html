@@ -1,0 +1,84 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>SaveBite Yaoundé</title>
+<meta name="claude:search" content="Application de paniers anti-gaspillage pour Yaoundé, dans l'esprit de Too Good To Go. Les clients réservent des paniers d'invendus à prix réduit et les retirent avec un code. Les commerçants publient leurs paniers et valident les retraits. Fond vert forêt, tickets perforés, prix en FCFA.">
+  <meta name="description" content="Réservez les invendus des boulangeries, restaurants et commerces de Yaoundé à prix réduit. Payez avec MTN MoMo ou Orange Money et retirez sur place.">
+  <meta name="theme-color" content="#0e3b2c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+<div id="site-header"></div>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div>
+          <h1>Les invendus de Yaoundé, sauvés avant la fermeture.</h1>
+          <p class="lead">Boulangeries, restaurants et commerces de votre quartier vous réservent leurs paniers du jour à prix réduit. Vous payez avec votre téléphone et vous retirez sur place.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="explore.html">Voir les paniers du jour</a>
+            <a class="btn btn-ghost" href="login.html?mode=signup&amp;role=merchant">Je suis commerçant</a>
+          </div>
+          <p class="trust" id="trust"></p>
+        </div>
+        <section class="board" aria-labelledby="board-title">
+          <div class="board-head"><h2 id="board-title">À récupérer ce soir</h2><span id="board-count"></span></div>
+          <div class="chip-row" id="board-chips" role="group" aria-label="Filtrer par quartier"></div>
+          <div class="board-list" id="board-list" aria-live="polite"></div>
+          <a class="board-more" href="explore.html">Voir tous les paniers</a>
+        </section>
+      </div>
+    </section>
+    <section class="impact" aria-label="Impact de SaveBite">
+      <div class="container">
+        <p id="impact-line"></p>
+        <p class="note">Estimation : environ 2,5&nbsp;kg de CO₂ évités par panier sauvé. Chiffres illustratifs pendant la phase de démonstration.</p>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="how">
+      <div class="container">
+        <h2 id="how">Trois étapes, aucun gaspillage</h2>
+        <div class="steps">
+          <div class="step"><h3>Choisissez</h3><p>Filtrez par quartier ou par type de commerce et repérez les paniers qui ferment bientôt.</p></div>
+          <div class="step"><h3>Payez</h3><p>Réglez avec MTN MoMo ou Orange Money. Vous recevez aussitôt un code de retrait.</p></div>
+          <div class="step"><h3>Retirez</h3><p>Passez au commerce pendant le créneau indiqué et montrez votre code. C’est tout.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="pro-title">
+      <div class="container">
+        <div class="pro">
+          <div>
+            <h2 id="pro-title">Transformez vos invendus en revenus</h2>
+            <ul>
+              <li><span id="i1"></span><span>Publiez un panier en moins d’une minute : prix, quantité et créneau de retrait.</span></li>
+              <li><span id="i2"></span><span>Validez chaque retrait avec le code du client, sans caisse supplémentaire.</span></li>
+              <li><span id="i3"></span><span>Suivez vos ventes et le nombre de repas sauvés jour après jour.</span></li>
+            </ul>
+            <a class="btn btn-primary" href="login.html?mode=signup&amp;role=merchant">Devenir partenaire</a>
+          </div>
+          <div class="pro-visual" aria-hidden="true">
+            <div class="row-line"><span><b>Thomas M.</b><br><span class="muted">Panier du boulanger</span></span><span class="chip chip-warn">À remettre</span></div>
+            <div class="row-line"><span><b>Léa F.</b><br><span class="muted">Panier du boulanger x2</span></span><span class="chip chip-warn">À remettre</span></div>
+            <div class="row-line"><span><b>Brice T.</b><br><span class="muted">Panier du boulanger</span></span><span class="chip">Remis</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title">Questions fréquentes</h2>
+        <div class="faq">
+          <details><summary>Qu’est-ce qu’un panier surprise ?<span id="c1"></span></summary><p>C’est une sélection des invendus du jour, proposée à prix réduit. Le commerçant décrit le type de produits, mais le contenu exact change selon ce qui reste en fin de journée.</p></details>
+          <details><summary>Comment je paie ?<span id="c2"></span></summary><p>Par MTN MoMo ou Orange Money. Vous saisissez votre numéro, vous validez la demande sur votre téléphone, et votre code de retrait apparaît.</p></details>
+          <details><summary>Puis-je annuler ma réservation ?<span id="c3"></span></summary><p>Oui, tant que le créneau de retrait n’a pas commencé. Une fois le créneau ouvert, le panier est gardé pour vous jusqu’à la fin de l’horaire.</p></details>
+          <details><summary>Que faire en cas d’allergie ?<span id="c4"></span></summary><p>Précisez-le au commerçant au moment du retrait. Comme les paniers sont composés en fin de journée, il pourra vous dire ce qu’il contient.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/index.js"></script>
+</body></html>

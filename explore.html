@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Découvrir les paniers | SaveBite Yaoundé</title>
+  <meta name="description" content="Les paniers anti-gaspillage disponibles près de chez vous à Yaoundé.">
+  <meta name="theme-color" content="#0e3b2c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="container">
+      <div class="page-head">
+        <h1>Paniers près de chez vous</h1>
+        <p>Choisissez votre quartier, réservez en quelques secondes et passez le récupérer pendant le créneau.</p>
+      </div>
+
+      <div class="filters">
+        <div class="filters-top">
+          <div class="input-icon">
+            <label class="sr-only" for="q">Rechercher un commerce ou un plat</label>
+            <span id="q-icon"></span>
+            <input id="q" type="search" placeholder="Rechercher un commerce ou un plat" autocomplete="off">
+          </div>
+          <label class="sr-only" for="sort">Trier par</label>
+          <select id="sort">
+            <option value="ending">Bientôt terminé</option>
+            <option value="price">Prix croissant</option>
+            <option value="saving">Plus grosse réduction</option>
+          </select>
+        </div>
+        <div>
+          <p class="filter-label">Quartier</p>
+          <div class="chip-row" id="f-quartier" role="group" aria-label="Quartier"></div>
+        </div>
+        <div>
+          <p class="filter-label">Type de commerce</p>
+          <div class="chip-row" id="f-cat" role="group" aria-label="Type de commerce"></div>
+        </div>
+        <div style="display:flex;gap:24px;flex-wrap:wrap">
+          <label class="switch"><input type="checkbox" id="f-avail" checked> Masquer les paniers épuisés</label>
+          <label class="switch"><input type="checkbox" id="f-favs"> Mes favoris</label>
+        </div>
+      </div>
+
+      <p class="result-count" id="count" aria-live="polite"></p>
+      <div class="grid-2" id="results"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/explore.js"></script>
+</body>
+</html>
